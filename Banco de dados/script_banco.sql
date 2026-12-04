@@ -86,12 +86,12 @@ CREATE TABLE usuario (
 CREATE TABLE preferencias_usuario (
 	idUsuario INT PRIMARY KEY,
     temaClaro TINYINT NOT NULL DEFAULT 1,
-    totalTuristas TINYINT NOT NULL DEFAULT 1,
-    viaAerea TINYINT NOT NULL DEFAULT 1,
-    viaTerrestre TINYINT NOT NULL DEFAULT 1,
-    viaMaritima TINYINT NOT NULL DEFAULT 1,
-    viaFluvial TINYINT NOT NULL DEFAULT 1,
-    paisesEmissores TINYINT NOT NULL DEFAULT 1,
+    evolucaoDemanda TINYINT NOT NULL DEFAULT 1,
+    mercadosDestaque TINYINT NOT NULL DEFAULT 1,
+    participacaoMercados TINYINT NOT NULL DEFAULT 1,
+    sazonalidadeTuristica TINYINT NOT NULL DEFAULT 1,
+    preferenciaTransporte TINYINT NOT NULL DEFAULT 1,
+    distribuicaoGeografica TINYINT NOT NULL DEFAULT 1,
     
     FOREIGN KEY (idUsuario) REFERENCES usuario(idusuario)
 );
