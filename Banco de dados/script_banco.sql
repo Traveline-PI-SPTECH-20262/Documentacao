@@ -54,8 +54,13 @@ CREATE TABLE tela (
 
 CREATE TABLE cargo (
 	idCargo INT AUTO_INCREMENT PRIMARY KEY,
-    cargo VARCHAR(13) NOT NULL UNIQUE,
-    criado_em TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+    cargo VARCHAR(23) NOT NULL UNIQUE,
+    criado_em TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    
+    
+    idAgencia INT NOT NULL,
+    
+    FOREIGN KEY (idAgencia) REFERENCES agencia(idAgencia)
 );
 
 CREATE TABLE permissao (
